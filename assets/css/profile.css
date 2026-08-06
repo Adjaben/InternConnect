@@ -1,0 +1,21 @@
+/* Profile styles */
+.profile-hero {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(13,110,253,.08);
+  border: 1px solid rgba(13,110,253,.06);
+}
+.profile-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #e8f1ff;
+}
+.profile-meta li {
+  padding: .35rem 0;
+  border-bottom: 1px dashed #eef2f7;
+}
+.profile-meta li:last-child { border-bottom: 0; }
+.match-panel .progress-bar { background: #0d6efd; }

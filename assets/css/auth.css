@@ -1,0 +1,34 @@
+/* Auth pages */
+.auth-page {
+  background:
+    radial-gradient(circle at top right, rgba(13,110,253,.15), transparent 40%),
+    linear-gradient(180deg, #e8f1ff, #f5f8fc 45%);
+}
+.auth-wrapper {
+  padding: 3rem 0 4rem;
+  min-height: calc(100vh - 200px);
+  display: flex;
+  align-items: center;
+}
+.auth-card {
+  border-radius: 1.25rem !important;
+  overflow: hidden;
+}
+.auth-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto;
+  border-radius: 1rem;
+  background: #e8f1ff;
+  color: #0d6efd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+}
+.auth-card .form-control {
+  border-radius: .75rem;
+}
+.auth-card .btn {
+  border-radius: .75rem;
+}
