@@ -313,6 +313,9 @@ function dashboard_for_role(?string $role = null): string
     return match ($role) {
         'admin' => 'admin/admin_dashboard.php',
         'company' => 'company/company_dashboard.php',
+        'super_admin' => 'fyei/super_admin_dashboard.php',
+        'project_analyst' => 'fyei/project_analyst_dashboard.php',
+        'credit_analyst' => 'fyei/credit_analyst_dashboard.php',
         default => 'dashboard.php',
     };
 }

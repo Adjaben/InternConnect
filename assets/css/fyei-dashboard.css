@@ -1,0 +1,83 @@
+/* FYEI dashboard shell */
+.fyei-shell {
+  background: linear-gradient(180deg, #eef4ff 0%, #f5f8fc 180px);
+  min-height: calc(100vh - 56px);
+}
+.fyei-page-title {
+  font-weight: 750;
+  color: #0b3d91;
+}
+.fyei-filter-bar {
+  background: #fff;
+  border: 1px solid rgba(13, 110, 253, 0.1);
+  border-radius: 1rem;
+  padding: 1rem 1.15rem;
+  box-shadow: 0 8px 24px rgba(13, 110, 253, 0.06);
+  margin-bottom: 1.25rem;
+  position: sticky;
+  top: 64px;
+  z-index: 20;
+}
+.fyei-kpi-tile {
+  display: block;
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1rem;
+  border: 1px solid rgba(13, 110, 253, 0.08);
+  box-shadow: 0 8px 20px rgba(13, 110, 253, 0.05);
+  color: inherit;
+  height: 100%;
+  transition: transform 0.15s ease;
+}
+a.fyei-kpi-tile:hover {
+  transform: translateY(-2px);
+  color: inherit;
+}
+.fyei-kpi-label {
+  font-size: 0.78rem;
+  color: #6c7a89;
+  margin-bottom: 0.25rem;
+}
+.fyei-kpi-value {
+  font-size: 1.65rem;
+  font-weight: 750;
+  color: #0b3d91;
+}
+.fyei-panel {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.15rem;
+  border: 1px solid rgba(13, 110, 253, 0.08);
+  box-shadow: 0 8px 24px rgba(13, 110, 253, 0.05);
+  height: 100%;
+}
+.fyei-aging {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.fyei-aging-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #adb5bd;
+}
+.fyei-aging.amber .fyei-aging-dot { background: #ffc107; }
+.fyei-aging.red .fyei-aging-dot { background: #dc3545; }
+.fyei-empty {
+  color: #6c7a89;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+.fyei-view-as-banner {
+  background: #fff3cd;
+  border: 1px solid #ffe69c;
+  border-radius: 0.75rem;
+  padding: 0.65rem 1rem;
+  margin-bottom: 1rem;
+}
+@media (max-width: 768px) {
+  .fyei-filter-bar { position: static; }
+}

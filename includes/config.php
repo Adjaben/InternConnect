@@ -10,7 +10,7 @@ declare(strict_types=1);
 define('APP_NAME', 'InternLink');
 define('APP_ENV', 'local'); // local | production
 define('APP_DEBUG', true);
-define('APP_URL', 'http://localhost/intern_connect');
+define('APP_URL', 'http://localhost:8000');
 define('APP_VERSION', '1.0.0');
 
 // Database
@@ -59,6 +59,13 @@ define('REC_WEIGHT_EXPERIENCE', 0.10);
 define('REC_WEIGHT_LOCATION', 0.15);
 define('REC_WEIGHT_INTERESTS', 0.15);
 define('REC_WEIGHT_HISTORY', 0.15);
+
+// FYEI (Credit Facility) — PRD role codes
+define('FYEI_ROLE_SUPER_ADMIN', 'super_admin');
+define('FYEI_ROLE_PROJECT_ANALYST', 'project_analyst');
+define('FYEI_ROLE_CREDIT_ANALYST', 'credit_analyst');
+define('FYEI_SLA_AGING_DAYS_DEFAULT', 10);
+define('FYEI_EVAL_PASS_SCORE', 45);
 
 // Timezone
 date_default_timezone_set('Africa/Accra');

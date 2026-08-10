@@ -40,7 +40,7 @@ mysql -u root -p < database/sample_data.sql
 3. Update `includes/config.php`:
 
 ```php
-define('APP_URL', 'http://localhost/intern_connect'); // adjust to your path
+define('APP_URL', 'http://localhost:8000'); // adjust to your path
 define('DB_HOST', '127.0.0.1');
 define('DB_USER', 'root');
 define('DB_PASS', '');
@@ -67,6 +67,23 @@ Then set `APP_URL` to `http://localhost:8080`.
 | Admin   | admin@internlink.com      | Admin@123    |
 | Student | ama.mensah@example.com    | Student@123  |
 | Company | hr@techghana.com          | Company@123  |
+
+### FYEI staff (Credit Facility dashboards — option B)
+
+Import after the base schema:
+
+```bash
+mysql -u root -p internlink < database/fyei_schema.sql
+mysql -u root -p internlink < database/fyei_sample_data.sql
+```
+
+| Role | Email | Password |
+|------|-------|----------|
+| Super Admin | superadmin@fyei.local | Fyei@123 |
+| Project Analyst | pa1@fyei.local | Fyei@123 |
+| Credit Analyst | ca1@fyei.local | Fyei@123 |
+
+FYEI module lives under `/fyei/`. Milestone 2 delivers foundation schema, shared dashboard shell, and role routing. Dashboards D1–D3 and wizard nav follow in later milestones.
 
 ## Project structure
 

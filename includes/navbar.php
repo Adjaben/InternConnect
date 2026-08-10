@@ -31,6 +31,9 @@ $base = rtrim(APP_URL, '/');
                         <li class="nav-item"><a class="nav-link" href="<?= e($base) ?>/company/company_dashboard.php">Company</a></li>
                     <?php elseif ($user['role'] === 'admin'): ?>
                         <li class="nav-item"><a class="nav-link" href="<?= e($base) ?>/admin/admin_dashboard.php">Admin</a></li>
+                    <?php elseif (in_array($user['role'], ['super_admin', 'project_analyst', 'credit_analyst'], true)): ?>
+                        <li class="nav-item"><a class="nav-link" href="<?= e($base) ?>/<?= e(dashboard_for_role($user['role'])) ?>">FYEI Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="<?= e($base) ?>/fyei/applications.php">FYEI Cases</a></li>
                     <?php endif; ?>
                     <li class="nav-item">
                         <a class="nav-link position-relative" href="<?= e($base) ?>/notifications.php" title="Notifications">

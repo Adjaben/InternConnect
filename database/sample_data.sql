@@ -33,6 +33,10 @@ INSERT INTO industries (name) VALUES
 ('Design'),
 ('Telecommunications'),
 ('Agriculture'),
+('Architecture'),
+('Law'),
+('Economics'),
+('Social work'),
 ('Energy');
 
 -- Skills
